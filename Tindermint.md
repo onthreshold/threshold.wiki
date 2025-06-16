@@ -9,8 +9,6 @@ This repo seems to have been more or less untouched for the past 3 years. It doe
 
 There seems to have been a split in development 3 years ago (https://github.com/tendermint/tendermint2).
 
-https://github.com/jaekwon Jae Kwon seems to be a pretty big developer in this space
-
 ### Cosmos forked to cometbft
 
 who initially funded and maintained the tindermint repository forked and created cometbft. https://github.com/cometbft/cometbft. A successor 
@@ -22,6 +20,9 @@ The cometbft spec still seems up to date. [CometBft Spec](https://github.com/com
 
 ### Gno.land fork of tindermint2
 
+https://github.com/jaekwon Jae Kwon seems to be the founder of cosmos that forked off it
+
+- This article clears up some on the GnoLand fork https://medium.com/coinmonks/gnoland-cosmos-founders-reboot-to-become-a-better-cosmos-4e4af42af1d7
 
 [Tindermint2](https://github.com/tendermint/tendermint2) was the inital fork that lead development to a new project called gno.land. Not sure what they are doing, at a first glance they are using the tindermint2 repo to add go-lang esque smartcontracts on top of a chain. They seem to be trying to make a smartcontract. Unsure how they use tindermint.
 
