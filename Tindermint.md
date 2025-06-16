@@ -1,4 +1,4 @@
-Resources about Tindermint organized.
+# Resources about Tindermint organized.
 
 - [Tindermint Paper](https://arxiv.org/pdf/1807.04938)
 
@@ -9,7 +9,7 @@ This repo seems to have been more or less untouched for the past 3 years. It doe
 
 There seems to have been a split in development 3 years ago (https://github.com/tendermint/tendermint2).
 
-### Cosmos forked to cometbft
+## Cosmos forked to cometbft
 
 who initially funded and maintained the tindermint repository forked and created cometbft. https://github.com/cometbft/cometbft. A successor 
 
@@ -18,7 +18,7 @@ who initially funded and maintained the tindermint repository forked and created
 The cometbft spec still seems up to date. [CometBft Spec](https://github.com/cometbft/cometbft/tree/main/spec)
 
 
-### Gno.land fork of tindermint2
+## Gno.land forked to Ignite
 
 https://github.com/jaekwon Jae Kwon seems to be the founder of cosmos that forked off it
 
